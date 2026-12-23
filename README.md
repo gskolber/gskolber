@@ -19,7 +19,9 @@ Step into my tavern, traveler. **[Roll a d20](https://github.com/gskolber/gskolb
 <!-- ROLL:START -->
 | Adventurer | Roll | Date |
 |---|---|---|
-| _no one yet — be the first hero_ | 🎲 | — |
+| [@gskolber](https://github.com/gskolber) | 🎲 **9** | 2026-12-23 |
+
+<sub>1 rolls so far · 0× natural 20 · 0× natural 1</sub>
 <!-- ROLL:END -->
 
 ## 📺 Currently watching
