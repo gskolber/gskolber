@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hi,%20I'm%20Kolber&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Elixir%20%C2%B7%20Functional%20Programming%20%C2%B7%20D%26D&descAlignY=60&descSize=18" alt="header" width="100%"/>
+<img src="assets/header.svg" alt="Hi, I'm Kolber" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pduration=2000&color=A855F7&center=true&vCenter=true&width=560&lines=Backend+developer+%7C+Elixir+%26+FP;Clear+architecture%2C+simple+abstractions;Making+my+players+regret+their+decisions+%F0%9F%90%89)](https://github.com/gskolber)
 
@@ -42,5 +42,3 @@ Step into my tavern, traveler. **[Roll a d20](https://github.com/gskolber/gskolb
 
 * 📧 [gabrielkolber@outlook.com](mailto:gabrielkolber@outlook.com)
 * 💼 [LinkedIn](https://www.linkedin.com/in/gabrielkolber)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt=""/>
