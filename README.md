@@ -31,9 +31,9 @@ Step into my tavern, traveler. **[Roll a d20](https://github.com/gskolber/gskolb
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“A fool who doesn't know the rules is not as dangerous as a clever one who does.”*
+> *“I should have tried to get to know him better while he was alive.”*
 >
-> — **Hunter x Hunter**, <sub>Hunter x Hunter</sub>
+> — **Frieren**, <sub>Frieren: Beyond Journey's End</sub>
 <!-- QUOTE:END -->
 
 ## Contact
