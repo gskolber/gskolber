@@ -1,4 +1,4 @@
-# Hi, I'm Kolber 👋
+# Hi, I'm Kolber 
 
 I'm a backend developer focused on **Elixir** and functional programming.
 
@@ -8,7 +8,7 @@ When I'm not coding, I'm usually watching anime, preparing a new **D&D campaign*
 
 Some of my favorites are *Hunter x Hunter* and *Frieren*.
 
-## 📫 Contact
+## Contact
 
 * 📧 [gabrielkolber@outlook.com](mailto:gabrielkolber@outlook.com)
 * 💼 [LinkedIn](https://www.linkedin.com/in/gabrielkolber)
