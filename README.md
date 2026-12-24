@@ -33,9 +33,9 @@ Step into my tavern, traveler. **[Roll a d20](https://github.com/gskolber/gskolb
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“I should have tried to get to know him better while he was alive.”*
+> *“Even a short adventure can change you for the rest of your life.”*
 >
-> — **Frieren**, <sub>Frieren: Beyond Journey's End</sub>
+> — **Himmel**, <sub>Frieren: Beyond Journey's End</sub>
 <!-- QUOTE:END -->
 
 ## Contact
