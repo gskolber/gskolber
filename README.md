@@ -33,9 +33,9 @@ Step into my tavern, traveler. **[Roll a d20](https://github.com/gskolber/gskolb
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Even a short adventure can change you for the rest of your life.”*
+> *“Roll for initiative.”*
 >
-> — **Himmel**, <sub>Frieren: Beyond Journey's End</sub>
+> — **Every DM, ever**, <sub>Dungeons & Dragons</sub>
 <!-- QUOTE:END -->
 
 ## Contact
