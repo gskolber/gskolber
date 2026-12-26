@@ -27,15 +27,15 @@ Step into my tavern, traveler. **[Roll a d20](https://github.com/gskolber/gskolb
 ## 📺 Currently watching
 
 <!-- ANIME:START -->
-<table><tr><td align="center" width="140"><a href="https://myanimelist.net/anime/61469/Steel_Ball_Run__JoJo_no_Kimyou_na_Bouken"><img src="https://cdn.myanimelist.net/r/192x272/images/anime/1065/158884.jpg?s=7dcb1b9f87de3035bdc30cee2bc7e8ca" width="110" alt="Steel Ball Run: JoJo&#x27;s Bizarre Adventure"></a><br><sub><b>Steel Ball Run: JoJo&#x27;s Bizarre Adventure</b><br>ep 1/?</sub></td><td align="center" width="140"><a href="https://myanimelist.net/anime/54913/Shinmai_Ossan_Boukensha_Saikyou_Party_ni_Shinu_hodo_Kitaerarete_Muteki_ni_Naru"><img src="https://cdn.myanimelist.net/r/192x272/images/anime/1212/144711.jpg?s=1f1e2423b8f377b439c470e7899d2803" width="110" alt="The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible"></a><br><sub><b>The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible</b><br>ep 1/12</sub></td><td align="center" width="140"><a href="https://myanimelist.net/anime/34572/Black_Clover"><img src="https://cdn.myanimelist.net/r/192x272/images/anime/2/88336.jpg?s=de555da9615451c395c487fbcd3aa715" width="110" alt="Black Clover"></a><br><sub><b>Black Clover</b><br>ep 1/170</sub></td><td align="center" width="140"><a href="https://myanimelist.net/anime/40834/Ousama_Ranking"><img src="https://cdn.myanimelist.net/r/192x272/images/anime/1347/117616.jpg?s=2917e50f8e02436c61fe06212454bedc" width="110" alt="Ranking of Kings"></a><br><sub><b>Ranking of Kings</b><br>ep 15/23</sub></td></tr></table>
+<table><tr><td align="center" width="140"><a href="https://myanimelist.net/anime/35839/Sora_yori_mo_Tooi_Basho"><img src="https://cdn.myanimelist.net/r/192x272/images/anime/6/89879.jpg?s=9221f61cf942b51d55b5ca9687d96756" width="110" alt="A Place Further Than The Universe"></a><br><sub><b>A Place Further Than The Universe</b><br>ep 1/13</sub></td><td align="center" width="140"><a href="https://myanimelist.net/anime/32182/Mob_Psycho_100"><img src="https://cdn.myanimelist.net/r/192x272/images/anime/8/80356.jpg?s=4c98a3ed436e8096e05d8c01d1e63a10" width="110" alt="Mob Psycho 100"></a><br><sub><b>Mob Psycho 100</b><br>ep 1/12</sub></td><td align="center" width="140"><a href="https://myanimelist.net/anime/61469/Steel_Ball_Run__JoJo_no_Kimyou_na_Bouken"><img src="https://cdn.myanimelist.net/r/192x272/images/anime/1065/158884.jpg?s=7dcb1b9f87de3035bdc30cee2bc7e8ca" width="110" alt="Steel Ball Run: JoJo&#x27;s Bizarre Adventure"></a><br><sub><b>Steel Ball Run: JoJo&#x27;s Bizarre Adventure</b><br>ep 1/?</sub></td><td align="center" width="140"><a href="https://myanimelist.net/anime/54913/Shinmai_Ossan_Boukensha_Saikyou_Party_ni_Shinu_hodo_Kitaerarete_Muteki_ni_Naru"><img src="https://cdn.myanimelist.net/r/192x272/images/anime/1212/144711.jpg?s=1f1e2423b8f377b439c470e7899d2803" width="110" alt="The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible"></a><br><sub><b>The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible</b><br>ep 1/12</sub></td></tr></table>
 <!-- ANIME:END -->
 
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Roll for initiative.”*
+> *“If you want to get to know someone, find out what makes him angry.”*
 >
-> — **Every DM, ever**, <sub>Dungeons & Dragons</sub>
+> — **Ging Freecss**, <sub>Hunter x Hunter</sub>
 <!-- QUOTE:END -->
 
 ## Contact
