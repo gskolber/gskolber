@@ -33,9 +33,9 @@ Step into my tavern, traveler. **[Roll a d20](https://github.com/gskolber/gskolb
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“If you want to get to know someone, find out what makes him angry.”*
+> *“I should have tried to get to know him better while he was alive.”*
 >
-> — **Ging Freecss**, <sub>Hunter x Hunter</sub>
+> — **Frieren**, <sub>Frieren: Beyond Journey's End</sub>
 <!-- QUOTE:END -->
 
 ## Contact
