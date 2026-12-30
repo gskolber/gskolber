@@ -33,9 +33,9 @@ Step into my tavern, traveler. **[Roll a d20](https://github.com/gskolber/gskolb
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Roll for initiative.”*
+> *“If you want to get to know someone, find out what makes him angry.”*
 >
-> — **Every DM, ever**, <sub>Dungeons & Dragons</sub>
+> — **Ging Freecss**, <sub>Hunter x Hunter</sub>
 <!-- QUOTE:END -->
 
 ## Contact
